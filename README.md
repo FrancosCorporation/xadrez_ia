@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/logo.svg" alt="Logo do xadrez_ia" width="128">
+</p>
+
 # Xadrez com IA
 
 Eu queria jogar xadrez no navegador com uma IA que responde de verdade — sem instalar nada, sem depender de serviço pago. Então construí o meu: o jogo inteiro é HTML, CSS e JavaScript puro, e a IA (Minimax com poda alfa-beta) roda dentro do browser.
